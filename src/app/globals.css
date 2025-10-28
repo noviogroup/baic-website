@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 20% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 20% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 20% 20%;
+    /* BAIC Primary Green #799A3D */
+    --primary: 81 46% 42%;
+    --primary-foreground: 0 0% 100%;
+    /* BAIC Accent Blue-Grey #455464 */
+    --secondary: 210 20% 34%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 10% 95%;
+    --muted-foreground: 210 10% 45%;
+    --accent: 210 20% 34%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 15% 88%;
+    --input: 210 15% 88%;
+    --ring: 81 46% 42%;
+    --radius: 0.5rem;
+    --chart-1: 81 46% 42%;
+    --chart-2: 210 20% 34%;
+    --chart-3: 45 90% 55%;
+    --chart-4: 200 70% 45%;
+    --chart-5: 30 80% 50%;
+  }
+
+  .dark {
+    --background: 210 25% 8%;
+    --foreground: 0 0% 95%;
+    --card: 210 20% 12%;
+    --card-foreground: 0 0% 95%;
+    --popover: 210 25% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 81 46% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 20% 34%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 15% 20%;
+    --muted-foreground: 210 10% 60%;
+    --accent: 210 20% 25%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 85.7% 97.3%;
+    --border: 210 20% 20%;
+    --input: 210 20% 20%;
+    --ring: 81 46% 42%;
+    --chart-1: 81 46% 42%;
+    --chart-2: 210 20% 34%;
+    --chart-3: 45 90% 55%;
+    --chart-4: 200 70% 45%;
+    --chart-5: 30 80% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
