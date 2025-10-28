@@ -8,9 +8,10 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary to-primary/80 text-primary-foreground">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDE2djhoOHYtOGgtOHptMCAxNnY4aDh2LThoLTh6bTE2LTE2djhoOHYtOGgtOHptMCAxNnY4aDh2LThoLTh6Ii8+PC9nPjwvZz48L3N2Zz4=')] opacity-20"></div>
-        <div className="container mx-auto px-4 py-20 lg:py-32 relative">
+      <section className="relative overflow-hidden text-white">
+        <div className="absolute inset-0 bg-[url('/hero-image.jpg')] bg-cover bg-center" />
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/95 via-primary/80 to-primary/60" />
+        <div className="relative container mx-auto px-4 py-20 lg:py-32">
           <div className="max-w-4xl">
             <Badge className="mb-4 bg-white/20 text-white border-white/30">
               Celebrating 40 Years of Excellence
@@ -28,7 +29,7 @@ export default function Home() {
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="text-lg border-white text-white hover:bg-white hover:text-primary">
+              <Button asChild size="lg" variant="outline" className="text-lg border-white text-[#7a9d3a] hover:bg-white hover:text-[#7a9d3a]">
                 <Link href="/programs">
                   Explore Services
                 </Link>
@@ -413,7 +414,7 @@ export default function Home() {
                 Check Your Eligibility
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary">
+            <Button asChild size="lg" variant="outline" className="border-white text-[#7a9d3a] hover:bg-white hover:text-[#7a9d3a]">
               <Link href="/about/contact">
                 Contact an Office
               </Link>

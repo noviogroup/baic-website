@@ -73,8 +73,14 @@ export default function EligibilityChecker() {
   return (
     <div className="container mx-auto px-4 py-12">
       <div className="max-w-3xl mx-auto">
-        <h1 className="text-3xl font-bold mb-2">Program Eligibility Checker</h1>
-        <p className="text-muted-foreground mb-8">Answer a few questions to find BAIC programs you're eligible for.</p>
+        <section className="relative mb-10 overflow-hidden rounded-3xl border border-primary/20 bg-gradient-to-br from-primary/90 via-primary/70 to-primary/40 px-8 py-12 text-white shadow-xl">
+          <div className="absolute inset-0 bg-[url('/images/eligibility-hero.jpg')] bg-cover bg-center" />
+          <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-primary/70 to-primary/40" />
+          <div className="relative z-10 max-w-2xl">
+            <h1 className="text-3xl font-bold mb-3">Program Eligibility Checker</h1>
+            <p className="text-white/90">Answer a few questions to find BAIC programs you're eligible for.</p>
+          </div>
+        </section>
 
         <Card>
           <CardHeader>

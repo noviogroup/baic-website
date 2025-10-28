@@ -68,9 +68,6 @@ export function Header() {
               alt="BAIC Logo"
               className="h-12 w-auto"
             />
-            <div className="flex flex-col">
-              <span className="text-xs text-muted-foreground">Growing. Partnering. Empowering.</span>
-            </div>
           </Link>
 
           {/* Desktop Navigation */}
